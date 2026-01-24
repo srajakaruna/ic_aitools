@@ -1,2 +1,2 @@
 # ic_aitools
-AI research tools
+List of AI research tools for text, voice, and image processing
